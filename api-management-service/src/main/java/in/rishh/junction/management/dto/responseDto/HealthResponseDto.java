@@ -1,4 +1,4 @@
-package in.rishh.junction.management.dto;
+package in.rishh.junction.management.dto.responseDto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

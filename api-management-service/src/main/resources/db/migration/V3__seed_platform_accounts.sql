@@ -2,7 +2,7 @@ INSERT INTO
     management_users(username, password, organization_id, role_id,enabled,created_at, updated_at)
 SELECT
     'platform-admin',
-    '$2b$10$vW9xYza1bCdEfGhIjKlMnOpQrStUvWxYzAbCdEfGhIjKlMnOpQrSt',
+    '$2a$10$qPSIs8IcbYcrRp.zuqF0P.U6uNpididG3F.z2yUhdNsOc3b6lECLW',
     NULL,
     roles.id,
     TRUE,
@@ -14,7 +14,7 @@ INSERT INTO
     management_users(username, password, organization_id, role_id,enabled,created_at, updated_at)
 SELECT
     'gateway-service',
-    '$2b$10$uVwXyZa1bCdEfGhIjKlMnO54dEfGhIjKlMnOpQrStUvWxYzAbCdEf',
+    '$2a$10$jcm/vXVQHy187NAHg3LwR.md5ULkDkVXJcTzNmFUnx.4KIpwhpyZS',
     NULL,
     roles.id,
     TRUE,

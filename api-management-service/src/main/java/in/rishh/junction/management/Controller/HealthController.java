@@ -1,7 +1,7 @@
 package in.rishh.junction.management.Controller;
 
 import in.rishh.junction.management.Service.HealthService;
-import in.rishh.junction.management.dto.HealthResponseDto;
+import in.rishh.junction.management.dto.responseDto.HealthResponseDto;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

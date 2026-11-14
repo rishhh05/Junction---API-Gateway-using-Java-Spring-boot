@@ -3,7 +3,7 @@ package in.rishh.junction.management.Service;
 import in.rishh.junction.management.Repository.ManagementUserRepository;
 import in.rishh.junction.management.dto.requestDto.AuthenticationRequest;
 import in.rishh.junction.management.dto.responseDto.AuthenticationResponse;
-import in.rishh.junction.management.entity.ManagementUsers;
+import in.rishh.junction.management.entity.ManagementUser;
 import in.rishh.junction.management.entity.OrganizationStatus;
 import in.rishh.junction.management.exception.ApiException;
 import org.springframework.beans.factory.annotation.Value;
@@ -38,7 +38,7 @@ public class AuthenticationService {
 
     @Transactional(readOnly = true)
     public AuthenticationResponse login(AuthenticationRequest authenticationRequest){
-        ManagementUsers mg_user = managementUserRepository.findByUsername(authenticationRequest.getUsername())
+        ManagementUser mg_user = managementUserRepository.findByUsername(authenticationRequest.getUsername())
                 .orElseThrow(()-> invalidCredentials());
 
         if(!mg_user.getEnabled() || !passwordEncoder.matches(authenticationRequest.getPassword(), mg_user.getPassword())){

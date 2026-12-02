@@ -38,6 +38,7 @@ public class AuthenticationService {
 
     @Transactional(readOnly = true)
     public AuthenticationResponse login(AuthenticationRequest authenticationRequest){
+        // match login credentials and generate a jwt token.
         ManagementUser mg_user = managementUserRepository.findByUsername(authenticationRequest.getUsername())
                 .orElseThrow(()-> invalidCredentials());
 
